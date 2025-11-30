@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFix Pro - Device Repair Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .services {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .services h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+        .service-item {
+            background-color: #ecf0f1;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .service-item h3 {
+            color: #34495e;
+            font-size: 1.3rem;
+        }
+        .price {
+            font-size: 1.5rem;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .contact {
+            background-color: #34495e;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .contact h2 {
+            margin-bottom: 1rem;
+        }
+        .contact p {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        .email-btn {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 1.5rem;
+            background-color: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .email-btn:hover {
+            background-color: #219653;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .service-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            .price {
+                margin-top: 1rem;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <header>
+        <h1>TechFix Pro</h1>
+        <p>Your Trusted Device Repair Specialists</p>
+    </header>
+
+    <div class="container">
+        <div class="services">
+            <h2>Our Services</h2>
+
+            <div class="service-item">
+                <div>
+                    <h3>🔋 Battery Replacement</h3>
+                    <p>Get your device running like new with a fresh battery</p>
+                </div>
+                <div class="price">$80</div>
+            </div>
+
+            <div class="service-item">
+                <div>
+                    <h3>📱 Screen Replacement</h3>
+                    <p>Cracked or broken screen? We'll fix it quickly</p>
+                </div>
+                <div class="price">$120</div>
+            </div>
+
+            <div class="service-item">
+                <div>
+                    <h3>⚙️ Device Setup</h3>
+                    <p>Professional setup for phones, iPads, and laptops</p>
+                </div>
+                <div class="price">$40</div>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Us Today</h2>
+            <p>📧 Email: daltontech12@gmail.com</p>
+            <p>📞 Phone: 601-913-5548</p>
+            <p>📍 Visit us for fast, reliable service!</p>
+            <a href="mailto:daltontech12@gmail.com" class="email-btn">Send Us an Email</a>
+        </div>
+    </div>
+</body>
+</html>
